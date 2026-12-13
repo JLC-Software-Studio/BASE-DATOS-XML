@@ -17,8 +17,8 @@ Clona o descarga el repositorio y abre los archivos con un editor compatible con
 
 ## Mantenimiento y atribución
 
-Repositorio mantenido en la cuenta **JLC-DevLab**. No se ha añadido una licencia nueva ni se ha alterado el contenido de los documentos. Antes de reutilizarlos o distribuirlos, comprueba su procedencia y los permisos aplicables.
+Repositorio mantenido en la cuenta **JLC-Software-Studio**. No se ha añadido una licencia nueva ni se ha alterado el contenido de los documentos. Antes de reutilizarlos o distribuirlos, comprueba su procedencia y los permisos aplicables.
 
 ## Más proyectos
 
-Consulta el [catálogo de proyectos públicos](https://github.com/JLC-DevLab/WebSite/blob/main/docs/PROYECTOS.md).
+Consulta el [catálogo de proyectos públicos](https://github.com/JLC-Software-Studio/WebSite/blob/main/docs/PROYECTOS.md).
